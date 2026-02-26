@@ -1,0 +1,35 @@
+body, html { margin: 0; padding: 0; height: 100%; font-family: 'Segoe UI', sans-serif; background: #cbdbe1; }
+
+.site-header {
+    height: 65px; background: white; display: flex; align-items: center;
+    padding: 0 25px; border-bottom: 1px solid #ddd; z-index: 1000; position: relative;
+}
+.logo { font-size: 22px; font-weight: bold; }
+.logo span { color: #cc4400; }
+.search-box { flex-grow: 1; text-align: center; }
+.search-box input { width: 350px; padding: 10px; border: 1px solid #ddd; border-radius: 5px; }
+.community-btn { background: #cc4400; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; }
+
+#map { position: absolute; top: 65px; bottom: 0; width: 100%; z-index: 1; background: #cbdbe1; }
+
+/* Timeline UI */
+.timeline-box {
+    position: absolute; bottom: 30px; left: 50%; transform: translateX(-50%);
+    width: 80%; max-width: 900px; background: rgba(255,255,255,0.95);
+    padding: 20px 40px; border-radius: 50px; z-index: 1000; box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+#time-slider { width: 100%; accent-color: #b32400; cursor: pointer; }
+.year-popup {
+    position: absolute; top: -45px; background: #b32400; color: white;
+    padding: 6px 15px; border-radius: 5px; font-weight: bold; transform: translateX(-50%);
+}
+.time-labels { display: flex; justify-content: space-between; margin-top: 10px; color: #888; font-size: 13px; }
+
+/* Country Style */
+.country-style { fill-opacity: 0.2; fill: #cc4400; color: #444; weight: 1; }
+/* Ин навиштаҷоти Leaflet-ро дар кунҷи поён пинҳон мекунад */
+.leaflet-control-attribution {
+    display: none !important;
+}
+.search-box { display: flex; justify-content: center; gap: 5px; flex-grow: 1; }
+.search-box button { padding: 10px; border-radius: 5px; border: 1px solid #ddd; cursor: pointer; background: #cc4400; color: white; }
