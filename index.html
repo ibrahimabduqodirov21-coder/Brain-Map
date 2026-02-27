@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>World History Map | 1940-2026</title>
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
     <link rel="stylesheet" href="style.css">
@@ -11,7 +12,9 @@
     <header class="site-header">
         <div class="logo">Ibrain<span>🗺Map</span></div>
         <div class="search-box">
-            <input type="text" id="country-search" placeholder="Search country or city...">
+            <div class="input-wrapper">
+                <input type="search" id="country-search" placeholder="Search for a country or city...">
+            </div>
             <button onclick="searchCountry()">Search</button>
         </div>
     </header>
